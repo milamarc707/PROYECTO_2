@@ -23,7 +23,7 @@ public class controlador {
     private final Diccionario servicio;
     private final csvService csvService;
 
-    // Spring inyecta el DictionaryService automáticamente
+    // Spring inyecta el Diccionario automáticamente
     public controlador(Diccionario servicio, csvService csvService) {
         this.servicio = servicio;
         this.csvService = csvService;
@@ -33,9 +33,7 @@ public class controlador {
     @PostMapping
     public ResponseEntity<Palabra> insertar(@RequestBody PalabraRequest request) {
         Palabra creada = servicio.insertar(request.getPalabra(), request.getSignificado());
-        if (creada == null) {
-            return ResponseEntity.status(HttpStatus.CONFLICT).build();
-        }
+        if (creada == null) {return ResponseEntity.status(HttpStatus.CONFLICT).build();}
         csvService.exportar();
         return ResponseEntity.ok(creada);
     }
