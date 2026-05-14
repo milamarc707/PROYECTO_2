@@ -73,21 +73,15 @@ public class Diccionario {
 
     //Búsqueda por prefijo autocompletar O(L+K)
     //se ordena con la cola
-    public List<Palabra> buscarPorPrefijo(String prefijo, int limite,
-                                          String ordenarPor, String orden) {
-        List<Palabra> encontradas = trie.buscarPorPrefijo(
-                prefijo.toLowerCase().trim()
-        );
+    public List<Palabra> buscarPorPrefijo(String prefijo, int limite, String ordenarPor, String orden) {
+        List<Palabra> encontradas = trie.buscarPorPrefijo(prefijo.toLowerCase().trim());
         return ordenarConCola(encontradas, limite, ordenarPor, orden);
     }
 
     //búsqueda por comodín, usa el Trie con backtracking
     //se ordena con la cola
-    public List<Palabra> buscarPorComodin(String patron, int limite,
-                                           String ordenarPor, String orden) {
-        List<Palabra> encontradas = trie.buscarPorComodin(
-                patron.toLowerCase().trim()
-        );
+    public List<Palabra> buscarPorComodin(String patron, int limite, String ordenarPor, String orden) {
+        List<Palabra> encontradas = trie.buscarPorComodin(patron.toLowerCase().trim());
         return ordenarConCola(encontradas, limite, ordenarPor, orden);
     }
 
@@ -96,8 +90,7 @@ public class Diccionario {
     //Actualiza una palabra existente buscándola por ID.
     //Maneja el caso donde el texto de la palabra cambia
     //elimina la clave vieja en la HashTable y la reinserta
-    public Palabra actualizar(int id, String nuevoTexto,
-                              String nuevoSignif, int nuevaFrecuencia) {
+    public Palabra actualizar(int id, String nuevoTexto, String nuevoSignif, int nuevaFrecuencia) {
         Palabra existente = tablaPorId.get(id);
         if (existente == null) return null;
 

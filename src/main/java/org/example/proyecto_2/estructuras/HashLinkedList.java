@@ -1,6 +1,6 @@
 package org.example.proyecto_2.estructuras;
 /**
- * Lista enlazada propia para manejar colisiones en la HashTable.
+ * Lista enlazada propia para manejar colisiones en la TablaHash.
  */
 
 public class HashLinkedList<K, V> {
@@ -26,7 +26,7 @@ public class HashLinkedList<K, V> {
             current = current.next;
         }
 
-        //si no existe, inserta al inicio O(1)
+        //si no existe, inserta al inicio
         NodoHash<K, V> newEntry = new NodoHash<>(key, value);
         newEntry.next = head;
         head = newEntry;

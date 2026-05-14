@@ -1,10 +1,6 @@
 package org.example.proyecto_2.estructuras;
 import org.example.proyecto_2.model.Palabra;
 
-/**
- *
- */
-
 public class NodoTrie {
     //26 letras del alfabeto, sin contar la ñ
     static final int TAMANO = 26;
