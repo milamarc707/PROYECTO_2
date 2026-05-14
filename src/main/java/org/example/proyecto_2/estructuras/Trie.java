@@ -71,7 +71,7 @@ public class Trie {
         return actual;
     }
 
-    // SEARCH BY PREFIX (autocompletar)
+    // autocompletar
     // Retorna todas las palabras que comienzan con el prefijo dado
     // O(L + K) K = número de palabras encontradas.
     public List<Palabra> buscarPorPrefijo(String prefijo) {

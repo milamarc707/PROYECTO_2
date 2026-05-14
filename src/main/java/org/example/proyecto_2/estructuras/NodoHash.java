@@ -2,9 +2,6 @@ package org.example.proyecto_2.estructuras;
 /**
  * Nodo de la lista enlazada usada para manejar colisiones.
  * Cada entrada guarda una clave, un valor y un puntero al siguiente nodo.
- *
- * @param <K> tipo de la clave
- * @param <V> tipo del valor
  */
 
 public class NodoHash<K, V> {

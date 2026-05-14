@@ -1,12 +1,9 @@
 package org.example.proyecto_2.estructuras;
 import java.util.Comparator;
 /**
- * Min-Heap genérico implementado desde cero.
+ * Min-Heap
  * El elemento "mínimo" según el Comparator siempre está en la cima.
  * Se usa para obtener Top-K palabras por frecuencia o alfabéticamente.
- * El Comparator se inyecta desde afuera, cumpliendo el requisito
- * de inyección de comportamiento del proyecto.
- * @param <T> tipo de los elementos almacenados
  */
 
 public class ColaPrioridad<T> {

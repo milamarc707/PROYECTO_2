@@ -1,11 +1,6 @@
 package org.example.proyecto_2.estructuras;
 /**
- * Tabla Hash genérica implementada desde cero.
- * Maneja colisiones por encadenamiento (cada bucket es una HashLinkedList).
- * No usa HashMap ni ninguna colección de Java para su lógica interna.
- *
- * @param <K> tipo de la clave (debe implementar hashCode() y equals())
- * @param <V> tipo del valor
+ * Hay dos, una con String para buscar por nombre y otra con Integer para buscar por ID.
  */
 
 public class TablaHash<K, V> {

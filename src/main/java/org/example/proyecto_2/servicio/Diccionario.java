@@ -10,11 +10,11 @@ import java.util.Comparator;
 import java.util.List;
 /**
  * Servicio principal del diccionario.
- * Orquesta el Trie, la HashTable y el Heap.
+ * usa el Trie, la HashTable y el Heap.
  * - HashTable<String, Palabra>  → búsqueda por nombre exacto
  * - HashTable<Integer, Palabra> → búsqueda por ID
  * - Trie → prefijo y comodín
- * - PriorityHeap → ordenamiento y Top-K
+ * - PriorityHeap → ordenamiento
  */
 @Service
 
@@ -156,7 +156,7 @@ public class Diccionario {
         return heap.obtenerTopK(limite);
     }
 
-    //PERSISTENCIA (usado por csvService)
+    //PERSISTENCIA
     //Inserta una palabra con ID y frecuencia ya definidos
     //Usado al cargar el csvService al inicio
     public void insertarDesdeCsv(int id, String texto, String significado, int frecuencia) {

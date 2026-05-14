@@ -1,9 +1,9 @@
 package org.example.proyecto_2.model;
 
 /**
- Modelo principal del diccionario.
- Implementa Comparable para ordenamiento natural (alfabético).
- Para ordenamiento por frecuencia se usará un Comparator externo.
+ El objeto palabra.
+ Implementa Comparable para ordenamiento.
+ Para ordenamiento por frecuencia se usa un Comparator externo.
  */
 
 public class Palabra implements Comparable<Palabra> {

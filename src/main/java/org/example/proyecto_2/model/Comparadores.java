@@ -2,9 +2,8 @@ package org.example.proyecto_2.model;
 import java.util.Comparator;
 
 /**
- * Fábrica de Comparators para Palabra.
- * Permite inyectar diferentes criterios de ordenamiento
- * sin modificar las estructuras de datos.
+ * Comparators para Palabra.
+ * Permite inyectar diferentes criterios de ordenamiento sin modificar las estructuras de datos.
  */
 public class Comparadores {
 
@@ -20,12 +19,7 @@ public class Comparadores {
     public static final Comparator<Palabra> FRECUENCIA_DESC =
             (a, b) -> Integer.compare(b.getFrecuencia(), a.getFrecuencia());
 
-    /**
-     * Selecciona el Comparator según parámetros recibidos del API.
-     * @param ordenarPor "alfabeto" o "frecuencia"
-     * @param orden      "asc" o "desc"
-     */
-
+    //Selecciona el Comparator según parámetros recibidos del API
     public static Comparator<Palabra> seleccionar(String ordenarPor, String orden) {
         boolean esAsc = "asc".equalsIgnoreCase(orden);
 

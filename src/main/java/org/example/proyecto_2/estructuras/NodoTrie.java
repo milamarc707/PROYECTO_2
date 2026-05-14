@@ -1,6 +1,10 @@
 package org.example.proyecto_2.estructuras;
 import org.example.proyecto_2.model.Palabra;
 
+/**
+ *
+ */
+
 public class NodoTrie {
     //26 letras del alfabeto, sin contar la ñ
     static final int TAMANO = 26;
@@ -26,7 +30,6 @@ public class NodoTrie {
     /**
      * Convierte un carácter en su índice dentro del arreglo de hijos.
      * a=0, b=1 etc
-     * @return índice válido, o -1 si el carácter no es valido
      */
     public static int charAIndice(char c) {
         if (c >= 'a' && c <= 'z') return c - 'a';

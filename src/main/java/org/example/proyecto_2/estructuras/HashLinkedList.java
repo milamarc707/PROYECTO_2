@@ -1,9 +1,6 @@
 package org.example.proyecto_2.estructuras;
 /**
  * Lista enlazada propia para manejar colisiones en la HashTable.
- * No usa LinkedList de Java — implementada desde cero.
- * @param <K> tipo de la clave
- * @param <V> tipo del valor
  */
 
 public class HashLinkedList<K, V> {

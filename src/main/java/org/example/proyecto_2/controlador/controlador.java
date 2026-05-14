@@ -11,6 +11,12 @@ import java.util.List;
 import java.util.Comparator;
 import static org.example.proyecto_2.persistence.csvService.*;
 
+/**
+ * @PostMapping para POST, @PutMapping para PUT, @DeleteMapping para DELETE, @GetMapping para GET.
+ * Los parámetros se capturas con @RequestParam y el body con @RequestBody
+ * 200 si todo bien, 404 si no existe, 409 si ya existe.
+ */
+
 @RestController
 @RequestMapping("/palabra")
 public class controlador {
@@ -110,14 +116,6 @@ public class controlador {
     }
 
     //Retorna todas las palabras del diccionario ordenadas.
-    /**
-     * GET /palabra?ordenarPor=alfabeto&orden=asc
-     *
-     *
-     * Parámetros opcionales:
-     *   ordenarPor → "alfabeto" (default) o "frecuencia"
-     *   orden      → "asc" (default) o "desc"
-     */
     @GetMapping
     public ResponseEntity<List<Palabra>> obtenerTodas(
             @RequestParam(defaultValue = "alfabeto") String ordenarPor,
